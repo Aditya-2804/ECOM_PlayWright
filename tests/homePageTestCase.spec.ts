@@ -109,9 +109,9 @@ test('Verify Product Details Page', async({page}) =>{
     page.getByText('Sauce Labs Backpack').click();
 
     const product = new ProductPage(page);
-    product.validateProductTitleText('Sauce Labs Backpack')
-    product.validateProductDescriptionText('carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.')
-    product.validateProductPriceText('$29.99')
+    await product.validateProductTitleText('Sauce Labs Backpack')
+    await product.validateProductDescriptionText('carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.')
+    await product.validateProductPriceText('$29.99')
 
 
 })
